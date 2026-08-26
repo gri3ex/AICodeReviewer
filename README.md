@@ -1,5 +1,10 @@
 # 🛡️ Secure Code Linter & AI Code Reviewer
 
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue?style=flat-square&logo=python&logoColor=white)
+![GUI](https://img.shields.io/badge/GUI-CustomTkinter-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![AST](https://img.shields.io/badge/Engine-AST-purple?style=flat-square)
+
 A modular, desktop static code analysis utility built in Python with a modern dark-theme GUI. It scans Python code and project directories using Abstract Syntax Trees (AST) to uncover security vulnerabilities, hardcoded secrets, and dangerous anti-patterns, providing interactive AI-powered recommendations and auto-fixes.
 
 ---
