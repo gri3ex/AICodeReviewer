@@ -33,7 +33,7 @@ A modular, desktop static code analysis utility built in Python with a modern da
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/AICodeReviewer.git](https://github.com/YOUR_USERNAME/AICodeReviewer.git)
+   git clone https://github.com/gri3ex/AICodeReviewer.git
    cd AICodeReviewer
 
 2. Create a virtual environment and activate it:
