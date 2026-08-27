@@ -43,7 +43,7 @@ A modular, desktop static code analysis utility built in Python with a modern da
 
 3. Install dependencies:
     ```bash
-    pip install customtkinter rich
+    pip install customtkinter tkinter rich
 
 4. Run the GUI application:
     ```bash
