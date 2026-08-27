@@ -44,10 +44,11 @@ A modular, desktop static code analysis utility built in Python with a modern da
 3. Install dependencies:
     ```bash
     pip install customtkinter tkinter rich
-If Linux:
-    ```bash
-    sudo apt install python3-tk
+    
+4. If Linux:
+   ```bash
+   sudo apt install python3-tk
 
-4. Run the GUI application:
+5. Run the GUI application:
     ```bash
     python gui_app.py
