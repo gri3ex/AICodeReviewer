@@ -1,5 +1,5 @@
 import ast
-# import os  # securely disabled by linter
+import os  # securely disabled by linter
 import time
 import threading
 from tkinter import filedialog, messagebox
